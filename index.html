@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>صاندال صيفي جديد</title>
+  <style>
+    body {
+      background-color: skyblue;
+      font-family: 'Segoe UI', sans-serif;
+      direction: rtl;
+      padding: 20px;
+      font-size: 20px;
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #333;
+      font-size: 26px;
+    }
+
+    .slider {
+      max-width: 300px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .slider img {
+      width: 100%;
+      height: auto;
+      display: none;
+      border-radius: 10px;
+    }
+
+    .slider img.active {
+      display: block;
+    }
+
+    .slider button {
+      position: absolute;
+      top: 40%;
+      background-color: rgba(0,0,0,0.3);
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      font-size: 20px;
+    }
+
+    .prev { left: 0; }
+    .next { right: 0; }
+
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .total {
+      font-size: 22px;
+      font-weight: bold;
+      margin-top: 15px;
+      background-color: white;
+      padding: 10px;
+      border-radius: 10px;
+    }
+
+    .total span {
+      color: red;
+    }
+
+    button[type="submit"] {
+      background-color: green;
+      color: white;
+      font-size: 22px;
+      padding: 10px;
+      border: none;
+      width: 100%;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 10px;
+    }
+
+    .thank-you {
+      display: none;
+      font-size: 22px;
+      color: darkgreen;
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 15px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>صاندال صيفي جديد</h1>
+  <h2>السعر: <strong style="color:black">2000 <span style="color:red;">DZD</span></strong></h2>
+
+  <div class="slider">
+    <img src="https://i.imgur.com/Kgoz8M0.jpg" class="active" alt="المنتوج">
+    <img src="https://i.imgur.com/de4XaFm.jpg" alt="المنتوج">
+    <img src="https://i.imgur.com/Znj1SrD.jpg" alt="المنتوج">
+    <img src="https://i.imgur.com/LccNTWV.jpg" alt="المنتوج">
+    <img src="https://i.imgur.com/ndL8W83.jpg" alt="المنتوج">
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </div>
+
+  <form id="orderForm" action="https://formspree.io/f/mvgklkaa" method="POST">
+    <label>الاسم الكامل:</label>
+    <input type="text" name="name" required>
+
+    <label>رقم الهاتف:</label>
+    <input type="tel" id="phone" name="phone" required>
+
+    <label>الولاية:</label>
+    <select name="state" id="state" required>
+      <option disabled selected>اختر ولايتك</option>
+      <option value="01 - أدرار">01 - أدرار</option>
+      <option value="02 - الشلف">02 - الشلف</option>
+      <option value="03 - الأغواط">03 - الأغواط</option>
+      <option value="04 - أم البواقي">04 - أم البواقي</option>
+      <option value="05 - باتنة">05 - باتنة</option>
+      <option value="06 - بجاية">06 - بجاية</option>
+      <option value="07 - بسكرة">07 - بسكرة</option>
+      <option value="08 - بشار">08 - بشار</option>
+      <option value="09 - البليدة">09 - البليدة</option>
+      <option value="10 - البويرة">10 - البويرة</option>
+      <option value="11 - تمنراست">11 - تمنراست</option>
+      <option value="12 - تبسة">12 - تبسة</option>
+      <option value="13 - تلمسان">13 - تلمسان</option>
+      <option value="14 - تيارت">14 - تيارت</option>
+      <option value="15 - تيزي وزو">15 - تيزي وزو</option>
+      <option value="16 - الجزائر">16 - الجزائر</option>
+      <option value="17 - الجلفة">17 - الجلفة</option>
+      <option value="18 - جيجل">18 - جيجل</option>
+      <option value="19 - سطيف">19 - سطيف</option>
+      <option value="20 - سعيدة">20 - سعيدة</option>
+      <option value="21 - سكيكدة">21 - سكيكدة</option>
+      <option value="22 - سيدي بلعباس">22 - سيدي بلعباس</option>
+      <option value="23 - عنابة">23 - عنابة</option>
+      <option value="24 - قالمة">24 - قالمة</option>
+      <option value="25 - قسنطينة">25 - قسنطينة</option>
+      <option value="26 - المدية">26 - المدية</option>
+      <option value="27 - مستغانم">27 - مستغانم</option>
+      <option value="28 - المسيلة">28 - المسيلة</option>
+      <option value="29 - معسكر">29 - معسكر</option>
+      <option value="30 - ورقلة">30 - ورقلة</option>
+      <option value="31 - وهران">31 - وهران</option>
+      <option value="32 - البيض">32 - البيض</option>
+      <option value="33 - إليزي">33 - إليزي</option>
+      <option value="34 - برج بوعريريج">34 - برج بوعريريج</option>
+      <option value="35 - بومرداس">35 - بومرداس</option>
+      <option value="36 - الطارف">36 - الطارف</option>
+      <option value="37 - تندوف">37 - تندوف</option>
+      <option value="38 - تيسمسيلت">38 - تيسمسيلت</option>
+      <option value="39 - الوادي">39 - الوادي</option>
+      <option value="40 - خنشلة">40 - خنشلة</option>
+      <option value="41 - سوق أهراس">41 - سوق أهراس</option>
+      <option value="42 - تيبازة">42 - تيبازة</option>
+      <option value="43 - ميلة">43 - ميلة</option>
+      <option value="44 - عين الدفلى">44 - عين الدفلى</option>
+      <option value="45 - النعامة">45 - النعامة</option>
+      <option value="46 - عين تموشنت">46 - عين تموشنت</option>
+      <option value="47 - غرداية">47 - غرداية</option>
+      <option value="48 - غليزان">48 - غليزان</option>
+      <option value="49 - تميمون">49 - تميمون</option>
+      <option value="50 - برج باجي مختار">50 - برج باجي مختار</option>
+      <option value="51 - أولاد جلال">51 - أولاد جلال</option>
+      <option value="52 - بني عباس">52 - بني عباس</option>
+      <option value="53 - عين صالح">53 - عين صالح</option>
+      <option value="54 - عين قزام">54 - عين قزام</option>
+      <option value="55 - تقرت">55 - تقرت</option>
+      <option value="56 - جانت">56 - جانت</option>
+      <option value="57 - المغير">57 - المغير</option>
+      <option value="58 - المنيعة">58 - المنيعة</option>
+    </select>
+
+    <label>البلدية:</label>
+    <input type="text" name="commune" required>
+
+    <label>المقاس:</label>
+    <select name="size" required>
+      <option disabled selected>اختر المقاس</option>
+      <option value="40">40</option>
+      <option value="41">41</option>
+      <option value="42">42</option>
+      <option value="43">43</option>
+      <option value="44">44</option>
+      <option value="45">45</option>
+    </select>
+
+    <label>الكمية (عدد الأزواج):</label>
+    <input type="number" id="quantity" name="quantity" value="1" min="1" max="100" required>
+
+    <div class="total" id="totalDisplay">السعر الإجمالي: <span id="totalPrice">2000</span> DZD</div>
+
+    <button type="submit">تأكيد الطلب</button>
+
+    <div class="thank-you" id="thankYouMessage">
+      شكرا للتعامل معنا! سنتواصل معك في أقرب وقت ممكن 😊
+    </div>
+  </form>
+
+  <script>
+    const images = document.querySelectorAll('.slider img');
+    let current = 0;
+
+    document.querySelector('.next').onclick = () => {
+      images[current].classList.remove('active');
+      current = (current + 1) % images.length;
+      images[current].classList.add('active');
+    };
+
+    document.querySelector('.prev').onclick = () => {
+      images[current].classList.remove('active');
+      current = (current - 1 + images.length) % images.length;
+      images[current].classList.add('active');
+    };
+
+    const quantityInput = document.getElementById("quantity");
+    const stateInput = document.getElementById("state");
+    const totalPriceSpan = document.getElementById("totalPrice");
+
+    function updateTotal() {
+      const quantity = parseInt(quantityInput.value) || 1;
+      const productPrice = 2000 * quantity;
+      const state = stateInput.value;
+      const southStates = [
+        "01 - أدرار", "11 - تمنراست", "30 - ورقلة", "33 - إليزي", "37 - تندوف",
+        "39 - الوادي", "49 - تميمون", "50 - برج باجي مختار", "51 - أولاد جلال",
+        "52 - بني عباس", "53 - عين صالح", "54 - عين قزام", "55 - تقرت",
+        "56 - جانت", "57 - المغير", "58 - المنيعة"
+      ];
+      const deliveryPrice = southStates.includes(state) ? 900 : 600;
+      totalPriceSpan.textContent = productPrice + deliveryPrice;
+    }
+
+    quantityInput.addEventListener('input', updateTotal);
+    stateInput.addEventListener('change', updateTotal);
+
+    document.getElementById("orderForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const form = this;
+      const phoneInput = document.getElementById("phone").value.trim();
+      const phonePattern = /^0\d{9}$/;
+      if (!phonePattern.test(phoneInput)) {
+        alert("الرقم خاطئ، يرجى إدخال 10 أرقام مثل: 0555123456");
+        return;
+      }
+
+      fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      }).then(response => {
+        if (response.ok) {
+          form.reset();
+          document.getElementById("thankYouMessage").style.display = "block";
+          document.getElementById("totalPrice").textContent = "2000";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
